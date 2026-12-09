@@ -1,0 +1,62 @@
+{
+  "Biblioteca Central / Pinacoteca": {
+    "description": "BC",
+    "image": "./imgs/bc.jpg",
+    "video": "https://youtu.be/5zwtSnZGfLI?si=Bgos4IQVQfNSmPzU"
+  },
+  "Reitoria": {
+    "description": "Reitoria",
+    "image": "./imgs/reitoria.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "STI": {
+    "description": "STI",
+    "image": "./imgs/sti.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "RU - Restaurante Universitário": {
+    "description": "RU - Restaurante Universitário",
+    "image": "./imgs/ru.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "HU - Hospital Universitário Lauro Wanderlay": {
+    "description": "HU - Hospital Universitário Lauro Wanderlay",
+    "image": "./imgs/hu.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "CCS - Centro de Ciências da Saúde": {
+    "description": "Reitoria",
+    "image": "./imgs/reitoria.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "CCHLA - Centro de Ciências Humanas, Línguas e Artes": {
+    "description": "CCHLA - Centro de Ciências Humanas, Línguas e Artes",
+    "image": "./imgs/demid.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "CCHLA . Midias Digitais - Demid": {
+    "description": "CCHLA . Midias Digitais - Demid",
+    "image": "./imgs/cchla.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "CCTA": {
+    "description": "CCTA . Centro de Comunicação, Turismo e Artes",
+    "image": "./imgs/sala.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "CCTA . Sala de Concertos Radegundis Feitosa": {
+    "description": "CCTA . Sala de Concertos Radegundis Feitosa",
+    "image": "./imgs/sala.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "CT - Centro de Técnologia": {
+    "description": "CA . Central de Aulas - Bloco A",
+    "image": "./imgs/ca.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+  "CA . Central de Aulas - Bloco A": {
+    "description": "CA . Central de Aulas - Bloco A",
+    "image": "./imgs/ca.jpg",
+    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  },
+}
