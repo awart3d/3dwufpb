@@ -1,62 +1,384 @@
 {
-  "Biblioteca Central / Pinacoteca": {
-    "description": "BC",
-    "image": "./imgs/bc.jpg",
-    "video": "https://youtu.be/5zwtSnZGfLI?si=Bgos4IQVQfNSmPzU"
-  },
-  "Reitoria": {
+  "REITORIA": {
     "description": "Reitoria",
     "image": "./imgs/reitoria.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+    "video": "https://youtu.be/Jg7sjhov5Bw?si=acT-mpRdG7XcVxTT"
   },
-  "STI": {
-    "description": "STI",
-    "image": "./imgs/sti.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  "BC": {
+    "description": "BC - Biblioteca Central / Pinacoteca",
+    "image": "./imgs/bc.jpg",
+    "video": "https://youtu.be/Jg7sjhov5Bw?si=acT-mpRdG7XcVxTT"
   },
-  "RU - Restaurante Universitário": {
+  "RU": {
     "description": "RU - Restaurante Universitário",
     "image": "./imgs/ru.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
   },
-  "HU - Hospital Universitário Lauro Wanderlay": {
+  "CON": {
+    "description": "Espaço de convivência",
+    "image": "./imgs/con.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "PRED": {
+    "description": "Prédio",
+    "image": "./imgs/pred.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "EST": {
+    "description": "Estacionamento",
+    "image": "./imgs/est.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CAP": {
+    "description": "Capela / Espaço de convivência",
+    "image": "./imgs/cap.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VLOURO": {
+    "description": "Via do Louro Cheiroso",
+    "image": "./imgs/vlouro.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VSUCUPIRA": {
+    "description": "Via da Sucupira",
+    "image": "./imgs/vsucupira.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VBRASIL": {
+    "description": "Via do Pau Brasil",
+    "image": "./imgs/vbrasil.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VCASTANHEIRAS": {
+    "description": "Via Castanheiras",
+    "image": "./imgs/vcastanheiras.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VACACIA": {
+    "description": "Via da Acácia Brasil",
+    "image": "./imgs/vacacia.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VOITICICA": {
+    "description": "Via Oiticica",
+    "image": "./imgs/voiticica.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VANGELIM": {
+    "description": "Via Angelim Rosa",
+    "image": "./imgs/vangelim.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VIPE": {
+    "description": "Via Ipê Roxo",
+    "image": "./imgs/vipe.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VJUAZEIRO": {
+    "description": "Via do Juazeiro",
+    "image": "./imgs/vjuazeiro.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VIMBRIBIDA": {
+    "description": "Via da Imbribida",
+    "image": "./imgs/vimbribida.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VSAPUCAIA": {
+    "description": "Via da Sapucaia",
+    "image": "./imgs/vsapucaia.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VREGO": {
+    "description": "Via Curva Caboatã de Rego",
+    "image": "./imgs/vrego.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VMUNGUBA": {
+    "description": "Via Curva da Munguba",
+    "image": "./imgs/vmunguba.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VJATAI": {
+    "description": "Via Jataí",
+    "image": "./imgs/vjatai.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VOURO": {
+    "description": "Via Chua de Ouro",
+    "image": "./imgs/vouro.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VCOPIUBA": {
+    "description": "Via Copiúba",
+    "image": "./imgs/vcopiuba.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VFLAMBOYANT": {
+    "description": "Via Flamboyant",
+    "image": "./imgs/vflamboyant.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VAMARELO": {
+    "description": "Via Ipê Amarelo",
+    "image": "./imgs/vamarelo.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VMANILA": {
+    "description": "Via Palmeira de Manila",
+    "image": "./imgs/vmanila.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "VCAVACU": {
+    "description": "Via Cavaçu",
+    "image": "./imgs/vcavacu.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "NAC": {
+    "description": "NAC - Núcleo de Arte Contemporânea",
+    "image": "./imgs/nac.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "MHJ": {
+    "description": "Museu Hermano José",
+    "image": "./imgs/mhj.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CC": {
+    "description": "Centro Cultural",
+    "image": "./imgs/cc.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "EEBAS": {
+    "description": "EEBAS - Escola Básica",
+    "image": "./imgs/eebas.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "ENTLES": {
+    "description": "Entrada Leste - CCS",
+    "image": "./imgs/entles.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "ENTOES": {
+    "description": "Entrada Oeste - CCHLA",
+    "image": "./imgs/entoes.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "ENTSUL": {
+    "description": "Entrada Sul - CT",
+    "image": "./imgs/entsul.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "ENTNOR": {
+    "description": "Entrada Norte - Reitoria",
+    "image": "./imgs/entnor.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CAMP": {
+    "description": "Centro Esportivo - Campo de futebol",
+    "image": "./imgs/camp.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "ARQU": {
+    "description": "Centro Esportivo - Arquibancada",
+    "image": "./imgs/arqu.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "GINA": {
+    "description": "Centro Esportivo - Ginásio",
+    "image": "./imgs/gina.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "PISC": {
+    "description": "Centro Esportivo - Piscina",
+    "image": "./imgs/pisc.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "PIST": {
+    "description": "Centro Esportivo - Pista de atletismo",
+    "image": "./imgs/pist.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "TENI": {
+    "description": "Centro Esportivo - Quadra de tênis",
+    "image": "./imgs/teni.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "QUAD": {
+    "description": "Centro Esportivo - Quadras Poliesportivas",
+    "image": "./imgs/quad.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "DP": {
+    "description": "Divisão de Patrimônio",
+    "image": "./imgs/dp.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "SUBS": {
+    "description": "Subestação de energia",
+    "image": "./imgs/subs.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "SEG": {
+    "description": "Segurança da UFPB",
+    "image": "./imgs/seg.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "RESI": {
+    "description": "Residência Universitária",
+    "image": "./imgs/resi.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "ETS": {
+    "description": "ETS - Escola Técnica de Saúde",
+    "image": "./imgs/ets.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCS": {
+    "description": "CCS - Centro de Ciências da Saúde",
+    "image": "./imgs/ccs.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSODO": {
+    "description": "CCS . Bloco de Odontologia",
+    "image": "./imgs/ccsodo.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSMOR": {
+    "description": "CCS . Bloco de Morfologia",
+    "image": "./imgs/ccsmor.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSPE": {
+    "description": "CCS . Pós de Enfermagem",
+    "image": "./imgs/ccspe.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSBS": {
+    "description": "CCS . Biblioteca Setorial",
+    "image": "./imgs/ccsbs.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSDORALICE": {
+    "description": "CCS . Bloco Profa Doralice Kluppel",
+    "image": "./imgs/ccsdoralice.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSFIS": {
+    "description": "CCS . Departamento de Fisiologia e Patologia",
+    "image": "./imgs/ccsfis.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSTRO": {
+    "description": "CCS . Núcleo de Medicina Tropical",
+    "image": "./imgs/ccstro.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSCEN": {
+    "description": "CCS . Centro de Ciências da Saúde",
+    "image": "./imgs/ccscen.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSNUT": {
+    "description": "CCS . Laboratório de Enfermagem e Clínica de Nutrição",
+    "image": "./imgs/ccsnut.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSOCU": {
+    "description": "CCS . Departamento de Terapia Ocupacional e Fonoaudiologia",
+    "image": "./imgs/ccsocu.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCSCEF": {
+    "description": "CCS - Clínica Escola de Fisioterapia",
+    "image": "./imgs/ccscef.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "SEAD": {
+    "description": "SEAD - Ensino a Distância",
+    "image": "./imgs/sead.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "HU": {
     "description": "HU - Hospital Universitário Lauro Wanderlay",
     "image": "./imgs/hu.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
   },
-  "CCS - Centro de Ciências da Saúde": {
-    "description": "Reitoria",
-    "image": "./imgs/reitoria.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  "SVO": {
+    "description": "SVO - Serviço de Verificação de Óbito",
+    "image": "./imgs/svo.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
   },
-  "CCHLA - Centro de Ciências Humanas, Línguas e Artes": {
-    "description": "CCHLA - Centro de Ciências Humanas, Línguas e Artes",
+  "CCM": {
+    "description": "CCM - Centro de Ciências Médicas",
+    "image": "./imgs/ccm.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCMACA": {
+    "description": "CCM - Centro Acadêmico",
+    "image": "./imgs/ccmaca.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "TELE": {
+    "description": "Telefonia",
+    "image": "./imgs/tele.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CEDESP": {
+    "description": "CEDESP",
+    "image": "./imgs/cedesp.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CA": {
+    "description": "Centro Acadêmico",
+    "image": "./imgs/ca.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CV": {
+    "description": "Centro de Vivência",
+    "image": "./imgs/cv.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "FABLAB": {
+    "description": "Centro de Vivência / FABLAB",
+    "image": "./imgs/fablab.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "STI": {
+    "description": "STI - Superintendência de Tecnologia da Informação",
+    "image": "./imgs/sti.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "INOVA": {
+    "description": "INOVA - Agência de Inovação Tecnológica",
+    "image": "./imgs/inova.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "DEMID": {
+    "description": "CCHLA . DEMID - Mídias Digitais",
     "image": "./imgs/demid.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
   },
-  "CCHLA . Midias Digitais - Demid": {
-    "description": "CCHLA . Midias Digitais - Demid",
+  "SINFRA": {
+    "description": "SINFRA",
+    "image": "./imgs/sinfra.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
+  },
+  "CCHLA": {
+    "description": "CCHLA - Centro de Ciências Humanas, Letras e Artes",
     "image": "./imgs/cchla.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
   },
-  "CCTA": {
-    "description": "CCTA . Centro de Comunicação, Turismo e Artes",
-    "image": "./imgs/sala.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  "CCHLABS": {
+    "description": "CCHLA - Biblioteca Setorial",
+    "image": "./imgs/cchlabs.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
   },
-  "CCTA . Sala de Concertos Radegundis Feitosa": {
-    "description": "CCTA . Sala de Concertos Radegundis Feitosa",
-    "image": "./imgs/sala.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
+  "CCHLACA": {
+    "description": "CCHLA - Centros Acadêmicos",
+    "image": "./imgs/cchlaca.jpg",
+    "video": "https://youtu.be/CPTsm7cx7TM?si=sNbHld1dalHtsf09"
   },
-  "CT - Centro de Técnologia": {
-    "description": "CA . Central de Aulas - Bloco A",
-    "image": "./imgs/ca.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
-  },
-  "CA . Central de Aulas - Bloco A": {
-    "description": "CA . Central de Aulas - Bloco A",
-    "image": "./imgs/ca.jpg",
-    "video": "https://youtu.be/xtCdl-4HDdk?si=c4xL0fKjI9R7q_AQ"
-  },
-}
+  "CCHLAPS": {
+    "description": "CCHLA . Pós em Psicologia Social",
+    "
